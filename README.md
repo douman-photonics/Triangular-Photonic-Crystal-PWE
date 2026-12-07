@@ -332,4 +332,5 @@ Possible extensions include:
 PhD Student in Photonics  
 Computational Photonics and Theoretical Physics
 
+Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
 GitHub: [douman-photonics](https://github.com/douman-photonics)
