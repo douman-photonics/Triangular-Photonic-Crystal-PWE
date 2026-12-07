@@ -212,7 +212,7 @@ The frequency distributions of the selected bands are examined to identify their
 
 **TE polarization — Band 4**
 
-<img src="Results/Full_BZ/TE%20Band4F-frequency%20Distribution.png" width="600">
+<img src="Results/Full_BZ/TE%20Band4F-requency%20Distribution.png" width="600">
 
 **TE polarization — Band 5**
 
