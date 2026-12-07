@@ -85,8 +85,7 @@ where $J_1$ is the first-order Bessel function of the first kind and $A_{\mathrm
 The Fourier coefficients of the dielectric function are
 
 $$
-\epsilon_{\mathbf{G}_i-\mathbf{G}_j}
-=
+\epsilon_{\mathbf{G}_i-\mathbf{G}_j} =
 \epsilon_{\mathrm{bg}}\delta_{ij}
 +
 (\epsilon_{\mathrm{rod}}-\epsilon_{\mathrm{bg}})
@@ -96,13 +95,7 @@ $$
 The inverse dielectric function is also expanded in Fourier components:
 
 $$
-\eta_{\mathbf{G}_i-\mathbf{G}_j}
-=
-\frac{1}{\epsilon_{\mathrm{bg}}}\delta_{ij}
-+
-\left(
-\frac{1}{\epsilon_{\mathrm{rod}}}
--
+\eta_{\mathbf{G}_i-\mathbf{G}_j} = \frac{1}{\epsilon_{\mathrm{bg}}}\delta_{ij} + \left( \frac{1}{\epsilon_{\mathrm{rod}}} -
 \frac{1}{\epsilon_{\mathrm{bg}}}
 \right)
 F(|\mathbf{G}_i-\mathbf{G}_j|).
@@ -119,8 +112,7 @@ The two independent polarizations of the two-dimensional photonic crystal are ca
 The electric field is perpendicular to the periodicity plane. The eigenvalue problem is formulated as
 
 $$
-\mathbf{A}_{\mathrm{TM}}\mathbf{E}
-=
+\mathbf{A}_{\mathrm{TM}}\mathbf{E} =
 \left(\frac{\omega}{c}\right)^2
 \boldsymbol{\epsilon}\mathbf{E},
 $$
@@ -128,8 +120,7 @@ $$
 where the diagonal elements of $\mathbf{A}_{\mathrm{TM}}$ are
 
 $$
-(A_{\mathrm{TM}})_{ij}
-=
+(A_{\mathrm{TM}})_{ij} =
 |\mathbf{k}+\mathbf{G}_i|^2\delta_{ij}.
 $$
 
@@ -138,8 +129,7 @@ $$
 The magnetic field is perpendicular to the periodicity plane. The corresponding matrix elements are
 
 $$
-(A_{\mathrm{TE}})_{ij}
-=
+(A_{\mathrm{TE}})_{ij} =
 \left[
 (\mathbf{k}+\mathbf{G}_i)
 \cdot
@@ -241,32 +231,26 @@ The frequency distributions of the selected bands are examined to identify their
 For two adjacent bands, the gap edges are determined from the maximum frequency of the lower band and the minimum frequency of the upper band:
 
 $$
-\omega_{\mathrm{lower}}^{\mathrm{edge}}
-=
+\omega_{\mathrm{lower}}^{\mathrm{edge}} =
 \max_{\mathbf{k}}\omega_n(\mathbf{k}),
 $$
 
 $$
-\omega_{\mathrm{upper}}^{\mathrm{edge}}
-=
+\omega_{\mathrm{upper}}^{\mathrm{edge}} =
 \min_{\mathbf{k}}\omega_{n+1}(\mathbf{k}).
 $$
 
 The absolute gap width is
 
 $$
-\Delta\tilde{\omega}
-=
-\omega_{\mathrm{upper}}^{\mathrm{edge}}
--
+\Delta\tilde{\omega} = \omega_{\mathrm{upper}}^{\mathrm{edge}} -
 \omega_{\mathrm{lower}}^{\mathrm{edge}}.
 $$
 
 The relative gap width is calculated as
 
 $$
-\Delta\tilde{\omega}_{\mathrm{rel}}
-=
+\Delta\tilde{\omega}_{\mathrm{rel}} =
 \frac{
 \Delta\tilde{\omega}
 }{
@@ -336,7 +320,11 @@ Possible extensions include:
 - Explicit evaluation of the overlap between TE and TM forbidden intervals.
 - Investigation of the effects of geometrical and dielectric parameters on the photonic band structure.
 - Extension to other lattice geometries and dielectric configurations.
+## 9. References
 
+1. Sakoda, K. (2005). *Optical Properties of Photonic Crystals* (2nd ed.). Springer.  
+   https://doi.org/10.1007/3-540-29526-0
+   
 ## Author
 
 **Douman**
