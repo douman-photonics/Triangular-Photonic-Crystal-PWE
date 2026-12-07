@@ -39,8 +39,6 @@ $$
 \left(0,\frac{2}{\sqrt{3}}\right).
 $$
 
-The reciprocal lattice is used to construct the plane-wave basis and sample the first Brillouin zone.
-
 ## 2. Theoretical Background
 
 ### 2.1. Plane-Wave Expansion Method
@@ -206,17 +204,17 @@ The band structures are calculated along the $\Gamma-M-K-\Gamma$ path for both p
 
 **TE polarization**
 
-![TE Band Structure](Results/Band_Structure/TE%20Band%20Structure.png)
+<img src="Results/Band_Structure/TE%20Band%20Structure.png" width="600">
 
 **TM polarization**
 
-![TM Band Structure](Results/Band_Structure/TM%20Band%20Structure.png)
+<img src="Results/Band_Structure/TM%20Band%20Structure.png" width="600">
 
 ### 4.2. Full Brillouin-Zone Sampling
 
 To investigate the band-gap properties beyond the high-symmetry directions, the first Brillouin zone is sampled using a $71\times71$ grid. After restricting the grid to the hexagonal Brillouin zone, 3745 wave vectors are retained.
 
-![Full Brillouin-Zone Sampling](Results/Full_BZ/Full%20Brillouin-Zone%20Sampling.png)
+<img src="Results/Full_BZ/Full%20Brillouin-Zone%20Sampling.png" width="600">
 
 ### 4.3. Frequency Distributions Across the Brillouin Zone
 
@@ -224,19 +222,19 @@ The frequency distributions of the selected bands are examined to identify their
 
 **TE polarization — Band 4**
 
-![TE Band 4 Frequency Distribution](Results/Full_BZ/TE%20Band4F-frequency%20Distribution.png)
+<img src="Results/Full_BZ/TE%20Band4F-frequency%20Distribution.png" width="600">
 
 **TE polarization — Band 5**
 
-![TE Band 5 Frequency Distribution](Results/Full_BZ/TE%20Band5-Frequency%20Distribution.png)
+<img src="Results/Full_BZ/TE%20Band5-Frequency%20Distribution.png" width="600">
 
 **TM polarization — Band 1**
 
-![TM Band 1 Frequency Distribution](Results/Full_BZ/TM%20Band1-Frequency%20Distribution.png)
+<img src="Results/Full_BZ/TM%20Band1-Frequency%20Distribution.png" width="600">
 
 **TM polarization — Band 2**
 
-![TM Band 2 Frequency Distribution](Results/Full_BZ/TM%20Band2-Frequency%20Distribution.png)
+<img src="Results/Full_BZ/TM%20Band2-Frequency%20Distribution.png" width="600">
 
 ### 4.4. Band-Gap Calculation
 
@@ -318,37 +316,7 @@ The calculation was performed up to $M=14$; higher cutoffs were not included in 
 - The TE gap exhibits a more noticeable dependence on the plane-wave cutoff and has not reached the same level of numerical stability.
 - A complete photonic band gap requires an overlap between the forbidden frequency intervals of the TE and TM polarizations. The separate gap calculations presented here do not, by themselves, establish such an overlap.
 
-## 7. Repository Structure
-
-```text
-Triangular-Photonic-Crystal-PWE/
-│
-├── README.md
-│
-├── Src/
-│   ├── main.m
-│   └── main2.m
-│
-├── Results/
-│   ├── Band_Structure/
-│   │   ├── TE Band Structure.png
-│   │   └── TM Band Structure.png
-│   │
-│   └── Full_BZ/
-│       ├── Full Brillouin-Zone Sampling.png
-│       ├── TE Band4F-frequency Distribution.png
-│       ├── TE Band5-Frequency Distribution.png
-│       ├── TM Band1-Frequency Distribution.png
-│       └── TM Band2-Frequency Distribution.png
-│
-├── Documentation/
-│   ├── Theoretical_Background.md
-│   └── Numerical_Method.md
-│
-└── LICENSE
-```
-
-## 8. Requirements
+## 7. Requirements
 
 - MATLAB
 - MATLAB's standard numerical computing and plotting functions
@@ -357,7 +325,7 @@ Triangular-Photonic-Crystal-PWE/
 
 No external MATLAB toolboxes are required for the core calculations.
 
-## 9. Scope and Future Work
+## 8. Scope and Future Work
 
 This project provides a numerical framework for investigating photonic band structures and polarization-dependent band gaps in two-dimensional periodic dielectric systems.
 
